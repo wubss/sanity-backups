@@ -1,0 +1,32 @@
+{
+  "name": "sanity-backups",
+  "version": "1.0.0",
+  "description": "Backup all Sanity projects and datasets",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "sanity-backup": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "backup": "node dist/index.js",
+    "dev": "tsc && node dist/index.js"
+  },
+  "keywords": [
+    "sanity",
+    "backup",
+    "cli"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@sanity/client": "^7.14.0",
+    "@sanity/export": "^6.0.2",
+    "chalk": "^5.6.2",
+    "ora": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.7",
+    "typescript": "^5.9.3"
+  }
+}
